@@ -9,6 +9,18 @@
       "destination": "/festa/index.html"
     },
     {
+      "source": "/briefing",
+      "destination": "https://personal-kids-app.vercel.app/briefing"
+    },
+    {
+      "source": "/briefing/",
+      "destination": "https://personal-kids-app.vercel.app/briefing"
+    },
+    {
+      "source": "/briefing/:path*",
+      "destination": "https://personal-kids-app.vercel.app/briefing/:path*"
+    },
+    {
       "source": "/guia",
       "destination": "/GUIA/index.html"
     },
