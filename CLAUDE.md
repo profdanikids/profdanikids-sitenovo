@@ -1,4 +1,4 @@
-# Site profdanikids.com — contexto para o Claude
+# Site profdanikids.com: contexto para o Claude
 
 ## Quem é o cliente
 - Daniel Felipe (Prof. Dani), marca **Daniel Felipe Personal Kids** (@profdani_kids), Florianópolis/SC.
